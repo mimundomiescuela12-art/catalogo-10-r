@@ -1,0 +1,465 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f4f9;
+  color: #333;
+  padding-bottom: 50px;
+}
+
+/* Barra superior fija */
+#top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #111;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  background: #25D366;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+/* Contenido Principal */
+main {
+  max-width: 1200px;
+  margin: 90px auto 20px auto;
+  padding: 15px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.6rem;
+  color: #222;
+}
+
+/* Cuadrícula optimizada para celular (2 columnas) y PC (4 columnas) */
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+@media (min-width: 768px) {
+  .grid-productos {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+  }
+}
+
+/* Tarjeta minimalista */
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .card img {
+      height: 200px;
+  }
+}
+
+.card-info {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+  text-align: center;
+}
+
+.nombre {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #333;
+  height: 2.4em; /* Controla la altura para mantener simetría */
+  overflow: hidden;
+}
+
+.precio {
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: #000;
+}
+
+/* Botón de compra directo a WhatsApp */
+.btn-comprar {
+  width: 100%;
+  background-color: #25D366;
+  color: white;
+  text-align: center;
+  padding: 8px 0;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.85rem;
+  margin-top: 4px;
+  transition: background 0.2s;
+}
+
+.btn-comprar:hover {
+  background-color: #1ebe5d;
+}
+
+/* Botón flotante para subir arriba */
+#btn-subir {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #111;
+  color: white;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  z-index: 1000;
+  font-size: 1.1rem;
+  transition: background 0.2s;
+}
+
+#btn-subir:hover {
+  background-color: #333;
+}
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+  background-color: #ffffff;
+  display: block;
+  margin: 0 auto;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f4f9;
+  color: #333;
+  padding-bottom: 50px;
+}
+
+/* Barra superior fija */
+#top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #111;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  background: #25D366;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+/* Contenido Principal */
+main {
+  max-width: 1200px;
+  margin: 90px auto 20px auto;
+  padding: 15px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.6rem;
+  color: #222;
+}
+
+/* Cuadrícula optimizada para celular (2 columnas) y PC (4 columnas) */
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+@media (min-width: 768px) {
+  .grid-productos {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+  }
+}
+
+/* Tarjeta minimalista */
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .card img {
+      height: 200px;
+  }
+}
+
+.card-info {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+  text-align: center;
+}
+
+.nombre {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #333;
+  height: 2.4em; /* Controla la altura para mantener simetría */
+  overflow: hidden;
+}
+
+.precio {
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: #000;
+}
+
+/* Botón de compra directo a WhatsApp */
+.btn-comprar {
+  width: 100%;
+  background-color: #25D366;
+  color: white;
+  text-align: center;
+  padding: 8px 0;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.85rem;
+  margin-top: 4px;
+  transition: background 0.2s;
+}
+
+.btn-comprar:hover {
+  background-color: #1ebe5d;
+}
+
+/* Botón flotante para subir arriba */
+#btn-subir {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #111;
+  color: white;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  z-index: 1000;
+  font-size: 1.1rem;
+  transition: background 0.2s;
+}
+
+#btn-subir:hover {
+  background-color: #333;
+}
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+  background-color: #ffffff;
+  display: block;
+  margin: 0 auto;
+}
+/* Centrar y darle espacio a la barra de categorías */
+.categorias-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px auto 30px auto;
+  justify-content: center; /* Esto los centra perfectamente en la pantalla */
+  align-items: center;
+}
+
+/* Hacer los botones grandes, visibles y modernos */
+.cat-btn {
+  background-color: #2a2a2a;
+  color: #ffffff;
+  border: 2px solid #ff5722; /* Un borde naranja llamativo */
+  padding: 12px 22px; /* Botones más gorditos y fáciles de tocar */
+  border-radius: 30px; /* Bordes totalmente redondeados tipo píldora */
+  cursor: pointer;
+  font-size: 1.05rem;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+/* Efecto cuando pasas el mouse o seleccionas la categoría */
+.cat-btn:hover, .cat-btn.active {
+  background-color: #ff5722; /* Fondo naranja brillante */
+  color: #ffffff;
+  border-color: #ff9800;
+  transform: translateY(-3px); /* Pequeño salto hacia arriba */
+  box-shadow: 0 6px 12px rgba(255,87,34,0.4);
+}
+/* Asegura que la tarjeta contenga los elementos flotantes */
+.card {
+  position: relative;
+}
+
+/* Botón de medidas */
+.btn-medidas {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background-color: #f8f9fa;
+  color: #2d3748;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 6px 0;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-medidas .icono {
+  font-size: 14px;
+}
+
+.btn-medidas:hover {
+  background-color: #edf2f7;
+  border-color: #a0aec0;
+  color: #1a202c;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  transform: translateY(-1px);
+}
+
+.btn-medidas:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Modal flotante (oculto por defecto) */
+.modal-medidas {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+/* Contenedor interno del modal */
+.modal-medidas .modal-contenido {
+  background-color: #ffffff;
+  padding: 24px 20px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 320px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.modal-medidas .modal-contenido h4 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  color: #1a202c;
+}
+
+.modal-medidas .modal-contenido p {
+  margin: 0;
+  font-size: 15px;
+  color: #4a5568;
+  font-weight: 500;
+}
+
+/* Botón cerrar (X) */
+.modal-medidas .cerrar-modal {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  color: #718096;
+}
+
+.modal-medidas .cerrar-modal:hover {
+  color: #1a202c;
+}

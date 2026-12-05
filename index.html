@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo 10 R - Joel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Barra de Buscador y Filtro de Precios -->
+    <div class="search-filter-bar">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="¿Qué estás buscando?" onkeyup="filtrarProductos()">
+        </div>
+        <div class="filter-sort">
+            <select id="sortSelect" onchange="ordenarProductos()">
+                <option value="default">Ordenar por...</option>
+                <option value="asc">Precio: Más bajo a más alto</option>
+                <option value="desc">Precio: Más alto a más bajo</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Botones de Categorías -->
+    <div class="categorias-nav">
+        <button class="cat-btn active" onclick="filtrarCategoria('todos')">Todos</button>
+        <button class="cat-btn" onclick="filtrarCategoria('juguetes')">Juguetes</button>
+        <button class="cat-btn" onclick="filtrarCategoria('variedades')">Variedades</button>
+        <button class="cat-btn" onclick="filtrarCategoria('arte')">Arte</button>
+        <button class="cat-btn" onclick="filtrarCategoria('ropa')">Ropa</button>
+    </div>
+
+    <!-- Inicio de la cuadrícula de productos -->
+    <div class="grid" id="productGrid">
+
+        <header id="top-bar">
+            <div class="logo">10 R - Catálogo</div>
+            <a href="#productos" class="nav-link">Ver Artículos</a>
+        </header>
+
+        <main id="productos">
+            <h1>Catálogo Disponible</h1>
+
+            <div class="grid-productos">
+
+                <!-- 1. Hulk grande -->
+                <div class="card" data-categoria="juguetes" data-precio="129000">
+                    <img src="https://lh3.googleusercontent.com/d/1eD-ZSbL3ylWMhUmpivTXegmIJZFUkNL4" alt="Hulk grande" id="img-1">
+                    <div class="card-info">
+                        <h3 class="nombre">Hulk grande</h3>
+                        <span class="precio">$129,000 COP</span>
+                        <button class="btn-medidas" data-medidas="29 Alto x 16 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Hulk%20grande" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 2. Spiderman -->
+                <div class="card" data-categoria="juguetes" data-precio="24990">
+                    <img src="https://lh3.googleusercontent.com/d/1K1nMJwNvAopGkbvPIX7DyAvU6cJITeXV" alt="Spiderman" id="img-2">
+                    <div class="card-info">
+                        <h3 class="nombre">Spiderman</h3>
+                        <span class="precio">$24,990 COP</span>
+                        <button class="btn-medidas" data-medidas="24 Alto x 11 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Spiderman" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 3. Pantera negra -->
+                <div class="card" data-categoria="juguetes" data-precio="50000">
+                    <img src="https://lh3.googleusercontent.com/d/1moBKqcT1r3QUCk7sfiCi1PXy2yjIuxoN" alt="Pantera negra" id="img-3">
+                    <div class="card-info">
+                        <h3 class="nombre">Pantera negra</h3>
+                        <span class="precio">$50,000 COP</span>
+                        <button class="btn-medidas" data-titulo="Descripción y medidas" data-medidas="Promoción: Si pagas $20,000 COP más te llevas la garra lanzadora (ahorras $5,000 COP).&#10;&#10;Medida: 29 Alto x 10 ancho cm.">
+                            <span class="icono">📝</span> Ver descripción
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Pantera%20negra" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 4. La Mole -->
+                <div class="card" data-categoria="juguetes" data-precio="99999">
+                    <img src="https://lh3.googleusercontent.com/d/1CiI2IEI3T5G95hcaS2qYj3m3AtlA9Hsf" alt="La Mole" id="img-4">
+                    <div class="card-info">
+                        <h3 class="nombre">La Mole</h3>
+                        <span class="precio">$99,999 COP</span>
+                        <button class="btn-medidas" data-medidas="35 Alto x 18 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20La%20Mole" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 5. Thanos grande -->
+                <div class="card" data-categoria="juguetes" data-precio="79990">
+                    <img src="https://lh3.googleusercontent.com/d/1RZQvzliYpHY5KIWzXqmhNqeeWSFeluVW" alt="Thanos grande" id="img-5">
+                    <div class="card-info">
+                        <h3 class="nombre">Thanos grande</h3>
+                        <span class="precio">$79,990 COP</span>
+                        <button class="btn-medidas" data-medidas="29 Alto x 16 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Thanos%20grande" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 6. Thanos pequeño -->
+                <div class="card" data-categoria="juguetes" data-precio="15000">
+                    <img src="https://lh3.googleusercontent.com/d/13JJUgEFuh6UZb4djx7VkhWTDXS_-auEI" alt="Thanos pequeño" id="img-6">
+                    <div class="card-info">
+                        <h3 class="nombre">Thanos pequeño</h3>
+                        <span class="precio">$15,000 COP</span>
+                        <button class="btn-medidas" data-medidas="16 Alto x 9 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Thanos%20pequeño" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 7. Spiderman Multiversal -->
+                <div class="card" data-categoria="juguetes" data-precio="29990">
+                    <img src="https://lh3.googleusercontent.com/d/1hvMtbi4TuuxXgetSW7JcRl0GsGWDvd7L" alt="Spiderman Multiversal" id="img-7">
+                    <div class="card-info">
+                        <h3 class="nombre">Spiderman Multiversal</h3>
+                        <span class="precio">$29,990 COP</span>
+                        <button class="btn-medidas" data-medidas="28 Alto x 10 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Spiderman%20Multiversal" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 8. Iron man negro -->
+                <div class="card" data-categoria="juguetes" data-precio="59990">
+                    <img src="https://lh3.googleusercontent.com/d/18UbIxtLIyMuDZATnWTgb2GGcbKByY7vZ" alt="Iron man negro" id="img-8">
+                    <div class="card-info">
+                        <h3 class="nombre">Iron man negro</h3>
+                        <span class="precio">$59,990 COP</span>
+                        <button class="btn-medidas" data-medidas="29 Alto x 10 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Iron%20man%20negro" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 9. Capitana Marvel -->
+                <div class="card" data-categoria="juguetes" data-precio="39990">
+                    <img src="https://lh3.googleusercontent.com/d/1wO78g-LNjxC2qz8dBgO4GJygMDvN8Yhk" alt="Capitana Marvel" id="img-9">
+                    <div class="card-info">
+                        <h3 class="nombre">Capitana Marvel</h3>
+                        <span class="precio">$39,990 COP</span>
+                        <button class="btn-medidas" data-medidas="29 Alto x 10 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Capitana%20Marvel" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 10. Star lord -->
+                <div class="card" data-categoria="juguetes" data-precio="29990">
+                    <img src="https://lh3.googleusercontent.com/d/1TKV5FmwYQ7v4feZreRMbGzQhcisN6S08" alt="Star lord" id="img-10">
+                    <div class="card-info">
+                        <h3 class="nombre">Star lord</h3>
+                        <span class="precio">$29,990 COP</span>
+                        <button class="btn-medidas" data-medidas="29 Alto x 10 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Star%20lord" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 11. Max Steel y Pantera con lanzador -->
+                <div class="card" data-categoria="juguetes" data-precio="79990">
+                    <img src="https://lh3.googleusercontent.com/d/1K7NrG-qqhFZItA2V7g3QU7jqAqplW5OU" alt="Max Steel y Pantera con lanzador" id="img-11">
+                    <div class="card-info">
+                        <h3 class="nombre">Max Steel y Pantera con lanzador</h3>
+                        <span class="precio">$79,990 COP</span>
+                        <button class="btn-medidas" data-medidas="28 Alto x 10 ancho cm. max steel">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Max%20Steel%20y%20Pantera%20con%20lanzador" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 12. Thor -->
+                <div class="card" data-categoria="juguetes" data-precio="39990">
+                    <img src="https://lh3.googleusercontent.com/d/1FKTgbRUR2CwgoqWxYK7oWLlSLDTwSfx6" alt="Thor" id="img-12">
+                    <div class="card-info">
+                        <h3 class="nombre">Thor</h3>
+                        <span class="precio">$39,990 COP</span>
+                        <button class="btn-medidas" data-medidas="32 Alto x 8 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Thor" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 13. 3 Soldados en caucho con uniforme -->
+                <div class="card" data-categoria="juguetes" data-precio="80000">
+                    <img src="https://lh3.googleusercontent.com/d/1nKgv_nwSfwLbUSOOAwva8kW-SL_IFsfW" alt="3 Soldados en caucho con uniforme" id="img-13">
+                    <div class="card-info">
+                        <h3 class="nombre">3 Soldados en caucho con uniforme</h3>
+                        <span class="precio">$80,000 COP</span>
+                        <button class="btn-medidas" data-medidas="33 Alto x 10 ancho cm. (cada soldado)">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%203%20Soldados%20en%20caucho%20con%20uniforme" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 14. Star War Strom -->
+                <div class="card" data-categoria="juguetes" data-precio="149900">
+                    <img src="https://lh3.googleusercontent.com/d/1Ei72LVRFJKwdYbiUFqSW1EfniE83uRuP" alt="Star War Strom" id="img-14">
+                    <div class="card-info">
+                        <h3 class="nombre">Star War Strom</h3>
+                        <span class="precio">$149,900 COP</span>
+                        <button class="btn-medidas" data-titulo="Descripción y medidas" data-medidas="Funciona con batería y habla.&#10;&#10;Medida: 34 Alto x 12 ancho cm.">
+                            <span class="icono">📝</span> Ver descripción
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Star%20War%20Strom" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 15. Iron man -->
+                <div class="card" data-categoria="juguetes" data-precio="10000">
+                    <img src="https://lh3.googleusercontent.com/d/1a8ZaSQfFUmY2GE3Umz3NIOO29ghcbATj" alt="Iron man" id="img-15">
+                    <div class="card-info">
+                        <h3 class="nombre">Iron man</h3>
+                        <span class="precio">$10,000 COP</span>
+                        <button class="btn-medidas" data-medidas="32 Alto x 13 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Iron%20man" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 16. Transformer de agua -->
+                <div class="card" data-categoria="juguetes" data-precio="9990">
+                    <img src="https://lh3.googleusercontent.com/d/1cUu86lMCxgnHNZ_zsrXi5JqByTYNpJAY" alt="Transformer de agua" id="img-16">
+                    <div class="card-info">
+                        <h3 class="nombre">Transformer de agua</h3>
+                        <span class="precio">$9,990 COP</span>
+                        <button class="btn-medidas" data-medidas="12 Alto x 8 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Transformer%20de%20agua" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 17. Pistola Nerft -->
+                <div class="card" data-categoria="juguetes" data-precio="50000">
+                    <img src="https://lh3.googleusercontent.com/d/1SqkMPMO3yrcHYccsNv7EJPjJ30vl0ypC" alt="Pistola Nerft" id="img-17">
+                    <div class="card-info">
+                        <h3 class="nombre">Pistola Nerft</h3>
+                        <span class="precio">$50,000 COP</span>
+                        <button class="btn-medidas" data-medidas="10 Alto x 30 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Pistola%20Nerft" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 18. Carros Mac Queen rojo + azul -->
+                <div class="card" data-categoria="juguetes" data-precio="15000">
+                    <img src="https://lh3.googleusercontent.com/d/1JvNzDumJ2RfAVWFp8VW-kGT1Jf6kCw-P" alt="Carros Mac Queen rojo + azul" id="img-18">
+                    <div class="card-info">
+                        <h3 class="nombre">Carros Mac Queen rojo + azul</h3>
+                        <span class="precio">$15,000 COP</span>
+                        <button class="btn-medidas" data-medidas="12 Alto x 22 ancho cm. caja">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Carros%20Mac%20Queen%20rojo%20+%20azul" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 19. Escudo de Capitán América -->
+                <div class="card" data-categoria="juguetes" data-precio="50000">
+                    <img src="https://lh3.googleusercontent.com/d/1Ve76G3r-B44wkkWDUjIVIQiFEZOf3r5A" alt="Escudo de Capitán América" id="img-19">
+                    <div class="card-info">
+                        <h3 class="nombre">Escudo de Capitán América</h3>
+                        <span class="precio">$50,000 COP</span>
+                        <button class="btn-medidas" data-medidas="33 cm de diámetro">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Escudo%20de%20Capitan%20America" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 20. 3 camiones verdes -->
+                <div class="card" data-categoria="juguetes" data-precio="12000">
+                    <img src="https://lh3.googleusercontent.com/d/1lue-zZeO_AIoKV8372b__nOkOS4boYlg" alt="3 camiones verdes" id="img-20">
+                    <div class="card-info">
+                        <h3 class="nombre">3 camiones verdes</h3>
+                        <span class="precio">$12,000 COP</span>
+                        <button class="btn-medidas" data-medidas="3 Alto x 8 ancho cm. (cada carro)">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%203%20camiones%20verdes" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 21. Flotador piscina recto -->
+                <div class="card" data-categoria="variedades" data-precio="15000">
+                    <img src="https://lh3.googleusercontent.com/d/12PsjXgkc8l_p9RifdCY5t78o7ftcqXF5" alt="Flotador piscina recto" id="img-21">
+                    <div class="card-info">
+                        <h3 class="nombre">Flotador piscina recto</h3>
+                        <span class="precio">$15,000 COP</span>
+                        <button class="btn-medidas" data-medidas="183 Alto x 69 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Flotador%20piscina%20recto" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 22. Policia legendario -->
+                <div class="card" data-categoria="juguetes" data-precio="10000">
+                    <img src="https://lh3.googleusercontent.com/d/1oVtGPmSWkR75JqwGMyMSGldrPemoiNt9" alt="Policia legendario" id="img-22">
+                    <div class="card-info">
+                        <h3 class="nombre">Policia legendario</h3>
+                        <span class="precio">$10,000 COP</span>
+                        <button class="btn-medidas" data-medidas="18 Alto x 10 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Policia%20legendario" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 23. Paletas de Ping Pong Top Life -->
+                <div class="card" data-categoria="variedades" data-precio="9990">
+                    <img src="https://lh3.googleusercontent.com/d/1j_sFYas4HBatFlGoqt-QzjfaGtq3aBCX" alt="Paletas de Ping Pong Top Life" id="img-23">
+                    <div class="card-info">
+                        <h3 class="nombre">Paletas de Ping Pong Top Life</h3>
+                        <span class="precio">$9,990 COP</span>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Paletas%20de%20Ping%20Pong%20Top%20Life" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 24. Colección "Los Gatos Guerreros" -->
+                <div class="card" data-categoria="variedades" data-precio="200000">
+                    <img src="https://lh3.googleusercontent.com/d/1qqPCiOI0z2eoys1bbixwkSPKF2SS484D" alt="Colección Los Gatos Guerreros" id="img-24">
+                    <div class="card-info">
+                        <h3 class="nombre">Colección "Los Gatos Guerreros"</h3>
+                        <span class="precio">$200,000 COP</span>
+                        <button class="btn-medidas" data-titulo="Títulos y medidas" data-medidas="Títulos incluidos en la colección:&#10;• Medianoche&#10;• Claro de luna&#10;• Aurora&#10;• Luz estelar&#10;• Crepúsculo&#10;• Atardecer&#10;&#10;Medida: 22 Alto x 13 ancho cm. (cada libro).">
+                            <span class="icono">📝</span> Ver descripción
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Coleccion%20Los%20Gatos%20Guerreros" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 25. Camara de Avenger -->
+                <div class="card" data-categoria="juguetes" data-precio="3000">
+                    <img src="https://lh3.googleusercontent.com/d/1U8dGrzY1D1XB0bJ4nKHX9jNjQDM9x_eh" alt="Camara de Avenger" id="img-25">
+                    <div class="card-info">
+                        <h3 class="nombre">Camara de Avenger</h3>
+                        <span class="precio">$3,000 COP</span>
+                        <button class="btn-medidas" data-medidas="5 Alto x 9 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Camara%20de%20Avenger" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 26. Dispensador de dulces -->
+                <div class="card" data-categoria="variedades" data-precio="15000">
+                    <img src="https://lh3.googleusercontent.com/d/1-3m7YlwJ-LZbQMDBCmfMLXaogfyWf6RS" alt="Dispensador de dulces" id="img-26">
+                    <div class="card-info">
+                        <h3 class="nombre">Dispensador de dulces</h3>
+                        <span class="precio">$15,000 COP</span>
+                        <button class="btn-medidas" data-titulo="Descripción del producto" data-medidas="Incluye 3 dispensadores de dulces (set por 3).">
+                            <span class="icono">📝</span> Ver descripción
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Dispensador%20de%20dulces" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 27. Cantante de KISS (Ace Frehley) -->
+                <div class="card" data-categoria="juguetes" data-precio="12000">
+                    <img src="https://lh3.googleusercontent.com/d/1oEJ4B2pMWxV8OTle72asn1om8E9gQUHG" alt="Cantante de KISS" id="img-27">
+                    <div class="card-info">
+                        <h3 class="nombre">Cantante de KISS (Ace Frehley)</h3>
+                        <span class="precio">$12,000 COP</span>
+                        <button class="btn-medidas" data-medidas="17 Alto x 8 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Cantante%20de%20KISS" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 28. 3 Mini camiones tipo Truks -->
+                <div class="card" data-categoria="juguetes" data-precio="3000">
+                    <img src="https://lh3.googleusercontent.com/d/1ffjrw72E9F7-xsFlRNG8ODGfc6zFsEdf" alt="3 Mini camiones tipo Truks" id="img-28">
+                    <div class="card-info">
+                        <h3 class="nombre">3 Mini camiones tipo Truks</h3>
+                        <span class="precio">$3,000 COP</span>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%203%20Mini%20camiones%20tipo%20Truks" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 29. Dinosaurios - colección -->
+                <div class="card" data-categoria="juguetes" data-precio="14990">
+                    <img src="https://lh3.googleusercontent.com/d/1mkIFuulSBDiDh25k9CFdLHwV5nlodZjx" alt="Dinosaurios colección" id="img-29">
+                    <div class="card-info">
+                        <h3 class="nombre">Dinosaurios - colección</h3>
+                        <span class="precio">$14,990 COP</span>
+                        <button class="btn-medidas" data-medidas="2 Alto x 3 ancho cm. (cada dino)">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Dinosaurios%20coleccion" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 30. Camion de bombero -->
+                <div class="card" data-categoria="juguetes" data-precio="10000">
+                    <img src="https://lh3.googleusercontent.com/d/18hD3P_OnboMdcSvj601CqM28UYYtNonV" alt="Camion de bombero" id="img-30">
+                    <div class="card-info">
+                        <h3 class="nombre">Camion de bombero</h3>
+                        <span class="precio">$10,000 COP</span>
+                        <button class="btn-medidas" data-medidas="10 Alto x 30 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Camion%20de%20bombero" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 31. 3 Carros Hot Weels colección de Supers -->
+                <div class="card" data-categoria="juguetes" data-precio="49990">
+                    <img src="https://lh3.googleusercontent.com/d/1FgwPVTyu7WmlzECH4wO7eg5Nb6VZ-1dx" alt="3 Carros Hot Weels colección de Supers" id="img-31">
+                    <div class="card-info">
+                        <h3 class="nombre">3 Carros Hot Weels colección de Supers</h3>
+                        <span class="precio">$49,990 COP</span>
+                        <button class="btn-medidas" data-medidas="2 Alto x 6 ancho cm. (cada carro)">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%203%20Carros%20Hot%20Weels%20colección%20de%20Supers" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 32. Dinosaurio armable Jurassic World -->
+                <div class="card" data-categoria="juguetes" data-precio="10000">
+                    <img src="https://lh3.googleusercontent.com/d/1rcBwIZH0AGVsC3VUERogCwlMA2AwJS_Q" alt="Dinosaurio armable Jurassic World" id="img-32">
+                    <div class="card-info">
+                        <h3 class="nombre">Dinosaurio armable Jurassic World</h3>
+                        <span class="precio">$10,000 COP</span>
+                        <button class="btn-medidas" data-medidas="20 Alto x 15 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Dinosaurio%20armable%20Jurassic%20World" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 33. 8 Carritos variados -->
+                <div class="card" data-categoria="juguetes" data-precio="5000">
+                    <img src="https://lh3.googleusercontent.com/d/1-4bMkrwAK0aXxgikGjYCbXN0m12P4oU7" alt="8 Carritos variados" id="img-33">
+                    <div class="card-info">
+                        <h3 class="nombre">8 Carritos variados</h3>
+                        <span class="precio">$5,000 COP</span>
+                        <button class="btn-medidas" data-medidas="25 Alto x 24 ancho cm. caja">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%208%20Carritos%20variados" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 34. Robot movimiento con Pila -->
+                <div class="card" data-categoria="juguetes" data-precio="39000">
+                    <img src="https://lh3.googleusercontent.com/d/1JHx_r2rnG5nwqRVD6hPtGfK18RQ-6Mv0" alt="Robot movimiento con Pila" id="img-34">
+                    <div class="card-info">
+                        <h3 class="nombre">Robot movimiento con Pila</h3>
+                        <span class="precio">$39,000 COP</span>
+                        <button class="btn-medidas" data-titulo="Descripción y medidas" data-medidas="Se mueve con pilas.&#10;&#10;Medida: 35 Alto x 15 ancho cm.">
+                            <span class="icono">📝</span> Ver descripción
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Robot%20movimiento%20con%20Pila" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 35. Carro mini campero -->
+                <div class="card" data-categoria="juguetes" data-precio="5000">
+                    <img src="https://lh3.googleusercontent.com/d/1lyrU5ZwZHDy2DnakCIduMGGvE_NqZEMz" alt="Carro mini campero" id="img-35">
+                    <div class="card-info">
+                        <h3 class="nombre">Carro mini campero</h3>
+                        <span class="precio">$5,000 COP</span>
+                        <button class="btn-medidas" data-medidas="7 Alto x 12 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Carro%20mini%20campero" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 36. Futbolin Soccer -->
+                <div class="card" data-categoria="variedades" data-precio="10000">
+                    <img src="https://lh3.googleusercontent.com/d/19Vxo_qDRhev9NIt7u1M8mtkC6rLVehTV" alt="Futbolin Soccer" id="img-36">
+                    <div class="card-info">
+                        <h3 class="nombre">Futbolin Soccer</h3>
+                        <span class="precio">$10,000 COP</span>
+                        <button class="btn-medidas" data-medidas="26 Alto x 30 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Futbolin%20Soccer" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 37. 3 libros Los Compas -->
+                <div class="card" data-categoria="variedades" data-precio="5000">
+                    <img src="https://lh3.googleusercontent.com/d/1TaPY99N0thZ6ts-e4IeEE88vpjjZL5wZ" alt="3 libros Los Compas" id="img-37">
+                    <div class="card-info">
+                        <h3 class="nombre">3 libros Los Compas</h3>
+                        <span class="precio">$5,000 COP</span>
+                        <button class="btn-medidas" data-titulo="Descripción del producto" data-medidas="Incluye 3 libros: 1 es edición original y los otros 2 son en papel periódico.">
+                            <span class="icono">📝</span> Ver descripción
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%203%20libros%20Los%20Compas" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 38. 1 libro Los Gatos Guerreros Rio oscuro -->
+                <div class="card" data-categoria="variedades" data-precio="40000">
+                    <img src="https://lh3.googleusercontent.com/d/1vB5D1NEs3_eODUzGueMGYJebHogSxP9R" alt="1 libro Los Gatos Guerreros Rio oscuro" id="img-38">
+                    <div class="card-info">
+                        <h3 class="nombre">1 libro Los Gatos Guerreros Rio oscuro</h3>
+                        <span class="precio">$40,000 COP</span>
+                        <button class="btn-medidas" data-medidas="22 Alto x 13 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%201%20libro%20Los%20Gatos%20Guerreros%20Rio%20oscuro" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 39. 1 libro Los Gatos Guerreros La mirada Secreta -->
+                <div class="card" data-categoria="variedades" data-precio="35000">
+                    <img src="https://lh3.googleusercontent.com/d/1L7-nrUSBUUEg9TdVne4yns4fOGwhdqZY" alt="1 libro Los Gatos Guerreros La mirada Secreta" id="img-39">
+                    <div class="card-info">
+                        <h3 class="nombre">1 libro Los Gatos Guerreros La mirada Secreta</h3>
+                        <span class="precio">$35,000 COP</span>
+                        <button class="btn-medidas" data-medidas="22 Alto x 13 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%201%20libro%20Los%20Gatos%20Guerreros%20La%20mirada%20Secreta" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 40. 3 Carros Hot Weels colección de Supers -->
+                <div class="card" data-categoria="juguetes" data-precio="50000">
+                    <img src="https://lh3.googleusercontent.com/d/1bDjB6LnS1Jr3UCNYTvM1FUHZteD7VHp_" alt="3 Carros Hot Weels colección de Supers" id="img-40">
+                    <div class="card-info">
+                        <h3 class="nombre">3 Carros Hot Weels colección de Supers</h3>
+                        <span class="precio">$50,000 COP</span>
+                        <button class="btn-medidas" data-medidas="3 Alto x 6 ancho cm. (cada carro)">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%203%20Carros%20Hot%20Weels%20colección%20de%20Supers" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 41. 2 Carros Hot Weels colección Extrem -->
+                <div class="card" data-categoria="juguetes" data-precio="30000">
+                    <img src="https://lh3.googleusercontent.com/d/1TUAtSusvmiZcDa7a1_0I3HFi0ShEyS4O" alt="2 Carros Hot Weels colección Extrem" id="img-41">
+                    <div class="card-info">
+                        <h3 class="nombre">2 Carros Hot Weels colección Extrem</h3>
+                        <span class="precio">$30,000 COP</span>
+                        <button class="btn-medidas" data-medidas="3 Alto x 6 ancho cm. (cada carro)">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%202%20Carros%20Hot%20Weels%20colección%20Extrem" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 42. Robot Transformer articulado -->
+                <div class="card" data-categoria="juguetes" data-precio="19990">
+                    <img src="https://lh3.googleusercontent.com/d/1eftadbeCWIaGtNXYnRiEPbTkLm5G1zLL" alt="Robot Transformer articulado" id="img-42">
+                    <div class="card-info">
+                        <h3 class="nombre">Robot Transformer articulado</h3>
+                        <span class="precio">$19,990 COP</span>
+                        <button class="btn-medidas" data-medidas="25.5 Alto x 15.5 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Robot%20Transformer%20articulado" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 43. XBOX 360 CON kinetic + 2 mandos -->
+                <div class="card" data-categoria="variedades" data-precio="299990">
+                    <img src="https://lh3.googleusercontent.com/d/1CjpX18goKaZBRs3BCgpOofFakde-THdU" alt="XBOX 360 CON kinetic + 2 mandos" id="img-43">
+                    <div class="card-info">
+                        <h3 class="nombre">XBOX 360 CON kinetic + 2 mandos</h3>
+                        <span class="precio">$299,990 COP</span>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20XBOX%20360%20CON%20kinetic%20+%202%20mandos" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 44. kit juegos de mesa -->
+                <div class="card" data-categoria="variedades" data-precio="19990">
+                    <img src="https://lh3.googleusercontent.com/d/1Y3U_ywAVMSkkSsMoAsrqCDJ0zXuHXzCx" alt="kit juegos de mesa" id="img-44">
+                    <div class="card-info">
+                        <h3 class="nombre">kit juegos de mesa</h3>
+                        <span class="precio">$19,990 COP</span>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20kit%20juegos%20de%20mesa" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 45. Kakashi con Susano -->
+                <div class="card" data-categoria="arte" data-precio="80000">
+                    <img src="https://lh3.googleusercontent.com/d/1GYdEaw-Az3cXV0QIEPMfboYFXs4-7Lx-" alt="Kakashi con Susano" id="img-45">
+                    <div class="card-info">
+                        <h3 class="nombre">Kakashi con Susano</h3>
+                        <span class="precio">$80,000 COP</span>
+                        <button class="btn-medidas" data-medidas="40 Alto x 29.5 ancho cm.">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Kakashi%20con%20Susano" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 46. Reloj Artístico -->
+                <div class="card" data-categoria="arte" data-precio="40000">
+                    <img src="https://lh3.googleusercontent.com/d/1rN4YuhYP4b2AOA7QNyuRR8tqfzVd1bbT" alt="Reloj Artístico" id="img-46">
+                    <div class="card-info">
+                        <h3 class="nombre">Reloj Artístico</h3>
+                        <span class="precio">$40,000 COP</span>
+                        <button class="btn-medidas" data-medidas="35 cm de diámetro">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Reloj%20Artistico" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 47. Camiseta de Naruto -->
+                <div class="card" data-categoria="ropa" data-precio="30000">
+                    <img src="https://lh3.googleusercontent.com/d/1DPAIjUI31mlVGL2-rHpOhX1u_1BcCW6N" alt="Camiseta de Naruto" id="img-47">
+                    <div class="card-info">
+                        <h3 class="nombre">Camiseta de Naruto</h3>
+                        <span class="precio">$30,000 COP</span>
+                        <button class="btn-medidas" data-medidas="Talla 11">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Camiseta%20de%20Naruto" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 48. Disfraz de Zoro (5 piezas) -->
+                <div class="card" data-categoria="ropa" data-precio="50000">
+                    <img src="https://lh3.googleusercontent.com/d/136o3PY3ASkYF1vkljLfL0WDyYVsPLEIl" alt="Disfraz de Zoro (5 piezas)" id="img-48">
+                    <div class="card-info">
+                        <h3 class="nombre">Disfraz de Zoro (5 piezas)</h3>
+                        <span class="precio">$50,000 COP</span>
+                        <button class="btn-medidas" data-titulo="Descripción y medidas" data-medidas="Incluye: 1 túnica blanca, 1 capa verde y 3 katanas.&#10;&#10;Medida: Para niño de 1.30 a 1.40 m.">
+                            <span class="icono">📝</span> Ver descripción
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Disfraz%20de%20Zoro%20(5%20piezas)" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 49. Tenis Nike -->
+                <div class="card" data-categoria="ropa" data-precio="30000">
+                    <img src="https://lh3.googleusercontent.com/d/1rM3j0onN6snXG4Ml1459A6SejIgZEgH0" alt="Tenis Nike" id="img-49">
+                    <div class="card-info">
+                        <h3 class="nombre">Tenis Nike</h3>
+                        <span class="precio">$30,000 COP</span>
+                        <button class="btn-medidas" data-medidas="Para pie de 23 cm">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20tenis%20nike" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 50. Zapatos negros -->
+                <div class="card" data-categoria="ropa" data-precio="30000">
+                    <img src="https://lh3.googleusercontent.com/d/1TrDTQsCw6KWIzzYf0qqUmQCtAZZ1DXBF" alt="Zapatos negros" id="img-50">
+                    <div class="card-info">
+                        <h3 class="nombre">Zapatos negros</h3>
+                        <span class="precio">$30,000 COP</span>
+                        <button class="btn-medidas" data-titulo="Descripción y medidas" data-medidas="Marca: Nike.&#10;&#10;Medida: Para pie de 23 cm.">
+                            <span class="icono">📝</span> Ver descripción
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20zapatos%20negros" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 51. Camisa elegante People -->
+                <div class="card" data-categoria="ropa" data-precio="30000">
+                    <img src="https://lh3.googleusercontent.com/d/1xfSi1iZdlilIHfH8vNrI9R39wvHETy58" alt="Camisa elegante People" id="img-51">
+                    <div class="card-info">
+                        <h3 class="nombre">Camisa elegante People</h3>
+                        <span class="precio">$30,000 COP</span>
+                        <button class="btn-medidas" data-medidas="Talla 10 niño">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Camisa%20elegante%20People" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 52. Pantalón jean Zara -->
+                <div class="card" data-categoria="ropa" data-precio="50000">
+                    <img src="https://lh3.googleusercontent.com/d/1wautMikF-AQ1rIeOa7rW9EnxNXDCIF02" alt="Pantalón jean Zara" id="img-52">
+                    <div class="card-info">
+                        <h3 class="nombre">Pantalón jean Zara</h3>
+                        <span class="precio">$50,000 COP</span>
+                        <button class="btn-medidas" data-medidas="Talla 10 niño">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Pantalon%20jean%20Zara" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 53. Bolsa tipo pantera -->
+                <div class="card" data-categoria="variedades" data-precio="80000">
+                    <img src="https://lh3.googleusercontent.com/d/1mVrx_B3mapO7Xz8eWjbFeLJV5-RBIg6Y" alt="Bolsa tipo pantera" id="img-53">
+                    <div class="card-info">
+                        <h3 class="nombre">Bolso tipo pantera</h3>
+                        <span class="precio">$80,000 COP</span>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20bolsa%20tipo%20pantera" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 54. Juego bolsa blanco con rosado y pequeña -->
+                <div class="card" data-categoria="variedades" data-precio="60000">
+                    <img src="https://lh3.googleusercontent.com/d/1MktJJ9uXnpC5IF4cVduQzeFxetblDZ9a" alt="Juego bolsa blanco con rosado y pequeña" id="img-54">
+                    <div class="card-info">
+                        <h3 class="nombre">Juego bolso blanco con rosado y pequeña</h3>
+                        <span class="precio">$60,000 COP</span>
+                        <button class="btn-medidas" data-titulo="Descripción del producto" data-medidas="Bolso y cosmetiquera color rosa &amp; beige">
+                            <span class="icono">📝</span> Ver descripción
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20juego%20bolsa%20blanco%20con%20rosado%20y%20pequeña" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 55.morral tejido -->
+                <div class="card" data-categoria="variedades" data-precio="15000">
+                    <img src="https://lh3.googleusercontent.com/d/1QTab58M4X61kETazx3zY3v2gvjulG5y1" alt="morral tejido" id="img-55">
+                    <div class="card-info">
+                        <h3 class="nombre">morral tejido</h3>
+                        <span class="precio">$15,000 COP</span>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20bolsa%20tipo%20morral" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 56. Clutch color vino tinto -->
+                <div class="card" data-categoria="variedades" data-precio="25000">
+                    <img src="https://lh3.googleusercontent.com/d/1WbWIPQzhSyO0cIVJXZKRpQ8k4Fxf-1qk" alt="Clutch color vino tinto" id="img-56">
+                    <div class="card-info">
+                        <h3 class="nombre">Clutch color vino tinto</h3>
+                        <span class="precio">$25,000 COP</span>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20clutch%20color%20vino%20tinto" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 57. Vestido semi elegante negro -->
+                <div class="card" data-categoria="ropa" data-precio="20000">
+                    <img src="https://lh3.googleusercontent.com/d/1fYwtj96rJ8mSxxXaBB9-F2eEQeewB8RB" alt="Vestido semi elegante negro" id="img-57">
+                    <div class="card-info">
+                        <h3 class="nombre">Vestido semi elegante negro</h3>
+                        <span class="precio">$20,000 COP</span>
+                        <button class="btn-medidas" data-medidas="Talla M">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20vestido%20semi%20elegante%20negro" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 58. Vestido elegante canutillo -->
+                <div class="card" data-categoria="ropa" data-precio="80000">
+                    <img src="https://lh3.googleusercontent.com/d/19TdjU2R3X6ctMrpaGh0OI0L5zWAsZJDA" alt="Vestido elegante canutillo" id="img-58">
+                    <div class="card-info">
+                        <h3 class="nombre">Vestido elegante canutillo</h3>
+                        <span class="precio">$80,000 COP</span>
+                        <button class="btn-medidas" data-medidas="Talla M">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20vestido%20elegante%20canutillo" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 59. Vestido tango -->
+                <div class="card" data-categoria="ropa" data-precio="80000">
+                    <img src="https://lh3.googleusercontent.com/d/1FbmyHJse-dYVJQTctmdEMYMxceNBk1nt" alt="Vestido tango" id="img-59">
+                    <div class="card-info">
+                        <h3 class="nombre">Vestido tango</h3>
+                        <span class="precio">$80,000 COP</span>
+                        <button class="btn-medidas" data-medidas="Talla M">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20vestido%20tango" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 60. Vestido de fiesta -->
+                <div class="card" data-categoria="ropa" data-precio="80000">
+                    <img src="https://lh3.googleusercontent.com/d/1bJ1FgBOUIlpcmqI3hIgJLxvJihT3Uzl_" alt="Vestido de fiesta" id="img-60">
+                    <div class="card-info">
+                        <h3 class="nombre">Vestido lentejuelas</h3>
+                        <span class="precio">$80,000 COP</span>
+                        <button class="btn-medidas" data-titulo="Descripción y medidas" data-medidas="Vestido elegante en lentejuelas.&#10;&#10;Medida: Talla M.">
+                            <span class="icono">📝</span> Ver descripción
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20vestido%20de%20fiesta" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 61. Chaqueta jean -->
+                <div class="card" data-categoria="ropa" data-precio="25000">
+                    <img src="https://lh3.googleusercontent.com/d/1pMbKiv02y7dXEUPo9mX6sQXF6-efkr9l" alt="Chaqueta jean" id="img-61">
+                    <div class="card-info">
+                        <h3 class="nombre">Chaqueta jean</h3>
+                        <span class="precio">$25,000 COP</span>
+                        <button class="btn-medidas" data-medidas="Talla M">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20chaqueta%20jean" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 62. Pompón blanco -->
+                <div class="card" data-categoria="variedades" data-precio="10000">
+                    <img src="https://lh3.googleusercontent.com/d/1qJ1nUN5ufTh8nH016RfiQA6mv1hbrV0Q" alt="Pompón blanco" id="img-62">
+                    <div class="card-info">
+                        <h3 class="nombre">Pompón blanco</h3>
+                        <span class="precio">$10,000 COP</span>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20pompon%20blanco" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 63. Pompón azul plateado -->
+                <div class="card" data-categoria="variedades" data-precio="8000">
+                    <img src="https://lh3.googleusercontent.com/d/1YPhorFHjtQYL5xix9Gbl51IfcrHHxnxr" alt="Pompón azul plateado" id="img-63">
+                    <div class="card-info">
+                        <h3 class="nombre">Pompón azul plateado</h3>
+                        <span class="precio">$8,000 COP</span>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20pompon%20azul%20plateado" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- ================= NUEVOS ARTÍCULOS (BLOQUE A) ================= -->
+
+                <!-- 64. Perro de peluche -->
+                <div class="card" data-categoria="juguetes" data-precio="30000">
+                    <img src="https://lh3.googleusercontent.com/d/1YcPvkP4dIQs7imyWhw5qFE5IYAT8WAlI" alt="Perro de peluche" id="img-64">
+                    <div class="card-info">
+                        <h3 class="nombre">Perro de peluche</h3>
+                        <span class="precio">$30,000 COP</span>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Perro%20de%20peluche" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 65. Capa perro -->
+                <div class="card" data-categoria="variedades" data-precio="30000">
+                    <img src="https://lh3.googleusercontent.com/d/1N3K2UcknySf3r7lgavrPbGp3QyGgQN0f" alt="Capa perro" id="img-65">
+                    <div class="card-info">
+                        <h3 class="nombre">Capa perro</h3>
+                        <span class="precio">$30,000 COP</span>
+                        <button class="btn-medidas" data-medidas="1.20 m de largo x 70 cm de ancho">
+                            <span class="icono">📏</span> Ver medidas
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Capa%20perro" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 66. Base para entreno tenis -->
+                <div class="card" data-categoria="variedades" data-precio="35000">
+                    <img src="https://lh3.googleusercontent.com/d/1MBCgeAJ6Pflz4dtdE-aEYUsV1xsWMFUI" alt="Base para entreno tenis" id="img-66">
+                    <div class="card-info">
+                        <h3 class="nombre">Base para entreno tenis</h3>
+                        <span class="precio">$35,000 COP</span>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Base%20para%20entreno%20tenis" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 67. Carro militar control remoto Corps Special -->
+                <div class="card" data-categoria="juguetes" data-precio="80000">
+                    <img src="https://lh3.googleusercontent.com/d/1Rw-m9UFvUiN3076faL8QEamQ2M_cluEf" alt="Carro militar control remoto Corps Special" id="img-67">
+                    <div class="card-info">
+                        <h3 class="nombre">Carro militar control remoto Corps Special</h3>
+                        <span class="precio">$80,000 COP</span>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Carro%20militar%20control%20remoto%20Corps%20Special" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 68. Radio -->
+                <div class="card" data-categoria="variedades" data-precio="30000">
+                    <img src="https://lh3.googleusercontent.com/d/1gytC2NgJGPV6uuol7g4yGkr0bI5N9-_6" alt="Radio" id="img-68">
+                    <div class="card-info">
+                        <h3 class="nombre">Radio</h3>
+                        <span class="precio">$30,000 COP</span>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Radio" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 69. Juego de cartas DOS -->
+                <div class="card" data-categoria="variedades" data-precio="10000">
+                    <img src="https://lh3.googleusercontent.com/d/1Pon9XHF9lrxqSJ4Y2C9swdE-S9Bi-YtW" alt="Juego de cartas DOS" id="img-69">
+                    <div class="card-info">
+                        <h3 class="nombre">Juego de cartas DOS</h3>
+                        <span class="precio">$10,000 COP</span>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Juego%20de%20cartas%20DOS" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 70. Flauta -->
+                <div class="card" data-categoria="variedades" data-precio="10000">
+                    <img src="https://lh3.googleusercontent.com/d/1fJ2KIIrQaDEK97vvsetGhqnimuzrBgb4" alt="Flauta" id="img-70">
+                    <div class="card-info">
+                        <h3 class="nombre">Flauta</h3>
+                        <span class="precio">$10,000 COP</span>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Flauta" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- ================= NUEVOS ARTÍCULOS (ACTUALIZACIÓN) ================= -->
+
+                <!-- 71. Garra lanzadora -->
+                <div class="card" data-categoria="juguetes" data-precio="25000">
+                    <img src="https://lh3.googleusercontent.com/d/1qcBdHJ4JUtAZd2Rc5DWZzvN8HKPQMVPv" alt="Garra lanzadora" id="img-71">
+                    <div class="card-info">
+                        <h3 class="nombre">Garra lanzadora</h3>
+                        <span class="precio">$25,000 COP</span>
+                        <button class="btn-medidas" data-titulo="Descripción del producto" data-medidas="Es combinable con cualquiera de los superhéroes de la página que son originales de Marvel.">
+                            <span class="icono">📝</span> Ver descripción
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Garra%20lanzadora" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 72. Cuadro de Arcángel Miguel (Diseño 1) -->
+                <div class="card" data-categoria="arte" data-precio="250000">
+                    <img src="https://lh3.googleusercontent.com/d/1y_M-YPOtdTSTWsA0iYEZB3w1qccaNdl9" alt="Cuadro de Arcángel Miguel" id="img-72">
+                    <div class="card-info">
+                        <h3 class="nombre">Cuadro de Arcángel Miguel</h3>
+                        <span class="precio">$250,000 COP</span>
+                        <button class="btn-medidas" data-titulo="Descripción y medidas" data-medidas="Técnica: Pintura al óleo.&#10;&#10;Medida: 40 Alto x 29.5 ancho cm.">
+                            <span class="icono">📝</span> Ver descripción
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Cuadro%20de%20Arcangel%20Miguel%20(diseño%201)" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+                <!-- 73. Cuadro de Arcángel Miguel (Diseño 2) -->
+                <div class="card" data-categoria="arte" data-precio="250000">
+                    <img src="https://lh3.googleusercontent.com/d/1WQcKMRGQHE26J9CUgdTrD9SOrypKdUYI" alt="Cuadro de Arcángel Miguel" id="img-73">
+                    <div class="card-info">
+                        <h3 class="nombre">Cuadro de Arcángel Miguel</h3>
+                        <span class="precio">$250,000 COP</span>
+                        <button class="btn-medidas" data-titulo="Descripción y medidas" data-medidas="Técnica: Pintura al óleo.&#10;&#10;Medida: 40 Alto x 29.5 ancho cm.">
+                            <span class="icono">📝</span> Ver descripción
+                        </button>
+                        <a href="https://wa.me/573150010027?text=Hola,%20quiero%20comprar%20Cuadro%20de%20Arcangel%20Miguel%20(diseño%202)" target="_blank" class="btn-comprar">Comprar</a>
+                    </div>
+                </div>
+
+            </div> <!-- Cierre de .grid-productos -->
+
+            <footer>
+                <p>Iniciativa <span>Las 10 R</span></p>
+            </footer>
+        </main>
+    </div> <!-- Cierre de #productGrid -->
+
+    <!-- Ventana modal flotante para medidas y descripciones -->
+    <div id="modal-medidas" class="modal-medidas">
+        <div class="modal-contenido">
+            <span class="cerrar-modal">&times;</span>
+            <h4>Dimensiones del producto</h4>
+            <p id="texto-medidas"></p>
+        </div>
+    </div>
+
+    <button id="btn-subir" aria-label="Subir arriba">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // 1. Buscador por texto (Expuesto al entorno global)
+        window.filtrarProductos = function() {
+            let input = document.getElementById('searchInput').value.toLowerCase();
+            let cards = document.getElementsByClassName('card');
+            for (let i = 0; i < cards.length; i++) {
+                let nombre = cards[i].getElementsByClassName('nombre')[0].innerText.toLowerCase();
+                cards[i].style.display = nombre.includes(input) ? "" : "none";
+            }
+        };
+
+        // 2. Filtro por categorías (Expuesto al entorno global)
+        window.filtrarCategoria = function(cat) {
+            let cards = document.getElementsByClassName('card');
+            let buttons = document.getElementsByClassName('cat-btn');
+
+            for (let btn of buttons) {
+                btn.classList.remove('active');
+                if (btn.textContent.toLowerCase() === cat) {
+                    btn.classList.add('active');
+                }
+            }
+
+            for (let i = 0; i < cards.length; i++) {
+                let categoria = cards[i].getAttribute('data-categoria');
+                cards[i].style.display = (cat === 'todos' || categoria === cat) ? "" : "none";
+            }
+        };
+
+        // 3. Ordenar por precio (Expuesto al entorno global)
+        window.ordenarProductos = function() {
+            let grid = document.querySelector('.grid-productos');
+            if (!grid) return;
+
+            let cards = Array.from(grid.getElementsByClassName('card'));
+            let sortValue = document.getElementById('sortSelect').value;
+
+            if (sortValue === 'asc') {
+                cards.sort((a, b) => parseInt(a.getAttribute('data-precio')) - parseInt(b.getAttribute('data-precio')));
+            } else if (sortValue === 'desc') {
+                cards.sort((a, b) => parseInt(b.getAttribute('data-precio')) - parseInt(a.getAttribute('data-precio')));
+            }
+
+            cards.forEach(card => grid.appendChild(card));
+        };
+
+        // 4. Botón de subir
+        let btnSubir = document.getElementById('btn-subir');
+        if (btnSubir) {
+            btnSubir.addEventListener('click', function() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        // 5. Botón de medidas y descripciones (Modal flotante)
+        window.addEventListener('click', function (e) {
+            const btnMedidas = e.target.closest('.btn-medidas');
+
+            if (btnMedidas) {
+                const medidas = btnMedidas.getAttribute('data-medidas');
+                const tituloPersonalizado = btnMedidas.getAttribute('data-titulo') || 'Dimensiones del producto';
+                const modal = document.getElementById('modal-medidas');
+                const texto = document.getElementById('texto-medidas');
+                const titulo = modal ? modal.querySelector('h4') : null;
+
+                if (modal && texto) {
+                    if (titulo) titulo.textContent = tituloPersonalizado;
+                    texto.style.whiteSpace = 'pre-line';
+                    texto.textContent = medidas || 'Información no especificada';
+                    modal.style.display = 'flex';
+                }
+            }
+
+            const modal = document.getElementById('modal-medidas');
+            if (modal && (e.target.classList.contains('cerrar-modal') || e.target === modal)) {
+                modal.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
